@@ -1,3 +1,4 @@
 # Changelog
 
 - adjust main loop
+- clean up docs wording
