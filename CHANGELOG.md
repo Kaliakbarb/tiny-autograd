@@ -3,3 +3,4 @@
 - adjust main loop
 - clean up docs wording
 - refine edge case handling
+- adjust validation
