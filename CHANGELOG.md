@@ -6,3 +6,4 @@
 - adjust validation
 - improve validation
 - rework validation
+- fix output formatting
