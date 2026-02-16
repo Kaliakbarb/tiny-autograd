@@ -7,3 +7,4 @@
 - improve validation
 - rework validation
 - fix output formatting
+- tweak naming
