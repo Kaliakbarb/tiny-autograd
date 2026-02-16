@@ -7,3 +7,4 @@
 - [ ] refactor into modules
 - [ ] add colors to output
 - [ ] package it properly
+- [ ] performance pass
