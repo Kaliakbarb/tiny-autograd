@@ -8,3 +8,4 @@
 - rework validation
 - fix output formatting
 - tweak naming
+- fix startup flow
