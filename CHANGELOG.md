@@ -9,3 +9,4 @@
 - fix output formatting
 - tweak naming
 - fix startup flow
+- adjust error handling
