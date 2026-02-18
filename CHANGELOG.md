@@ -10,3 +10,4 @@
 - tweak naming
 - fix startup flow
 - adjust error handling
+- tweak state handling
