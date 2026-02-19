@@ -14,3 +14,4 @@
 - rework startup flow
 - tighten naming
 - refine input parsing
+- refine state handling
