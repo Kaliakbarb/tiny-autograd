@@ -10,3 +10,4 @@
 - [ ] performance pass
 - [ ] better error messages
 - [ ] publish a small demo
+- [ ] handle unicode input
