@@ -12,3 +12,4 @@
 - adjust error handling
 - tweak state handling
 - rework startup flow
+- tighten naming
