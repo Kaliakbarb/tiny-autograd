@@ -17,3 +17,4 @@
 - refine state handling
 - refine config handling
 - adjust naming
+- clean up output formatting
