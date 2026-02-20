@@ -15,3 +15,4 @@
 - [ ] add screenshots to the readme
 - [ ] add tests
 - [ ] support a config file
+- [ ] keyboard shortcuts
