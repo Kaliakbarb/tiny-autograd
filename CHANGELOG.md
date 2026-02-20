@@ -15,3 +15,4 @@
 - tighten naming
 - refine input parsing
 - refine state handling
+- refine config handling
