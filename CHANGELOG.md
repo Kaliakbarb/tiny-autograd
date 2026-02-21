@@ -22,3 +22,4 @@
 - simplify docs wording
 - polish docs wording
 - fix help text
+- rework edge case handling
