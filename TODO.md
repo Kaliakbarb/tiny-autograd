@@ -18,3 +18,4 @@
 - [ ] keyboard shortcuts
 - [ ] add a CI workflow
 - [ ] dark mode
+- [ ] refactor into modules
