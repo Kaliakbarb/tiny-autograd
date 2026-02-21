@@ -20,3 +20,4 @@
 - clean up output formatting
 - tighten startup flow
 - simplify docs wording
+- polish docs wording
