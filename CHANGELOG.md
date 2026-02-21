@@ -18,3 +18,4 @@
 - refine config handling
 - adjust naming
 - clean up output formatting
+- tighten startup flow
