@@ -19,3 +19,4 @@
 - adjust naming
 - clean up output formatting
 - tighten startup flow
+- simplify docs wording
