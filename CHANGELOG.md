@@ -21,3 +21,4 @@
 - tighten startup flow
 - simplify docs wording
 - polish docs wording
+- fix help text
