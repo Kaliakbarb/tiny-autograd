@@ -25,3 +25,4 @@
 - rework edge case handling
 - improve main loop
 - tighten input parsing
+- tighten validation
