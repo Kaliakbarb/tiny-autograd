@@ -24,3 +24,4 @@
 - fix help text
 - rework edge case handling
 - improve main loop
+- tighten input parsing
