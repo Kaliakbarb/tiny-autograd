@@ -26,3 +26,4 @@
 - improve main loop
 - tighten input parsing
 - tighten validation
+- rework state handling
