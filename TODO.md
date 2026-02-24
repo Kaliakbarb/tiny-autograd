@@ -22,3 +22,4 @@
 - [ ] add colors to output
 - [ ] package it properly
 - [ ] performance pass
+- [ ] better error messages
