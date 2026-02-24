@@ -23,3 +23,4 @@
 - [ ] package it properly
 - [ ] performance pass
 - [ ] better error messages
+- [ ] publish a small demo
