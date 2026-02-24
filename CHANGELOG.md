@@ -29,3 +29,4 @@
 - rework state handling
 - clean up help text
 - refine help text
+- adjust state handling
