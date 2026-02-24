@@ -27,3 +27,4 @@
 - tighten input parsing
 - tighten validation
 - rework state handling
+- clean up help text
