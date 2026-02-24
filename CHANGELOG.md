@@ -28,3 +28,4 @@
 - tighten validation
 - rework state handling
 - clean up help text
+- refine help text
