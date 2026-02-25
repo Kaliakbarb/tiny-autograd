@@ -30,3 +30,4 @@
 - clean up help text
 - refine help text
 - adjust state handling
+- refine output formatting
