@@ -36,3 +36,4 @@
 - fix input parsing
 - simplify main loop
 - polish config handling
+- adjust startup flow
