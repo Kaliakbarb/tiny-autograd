@@ -37,3 +37,4 @@
 - simplify main loop
 - polish config handling
 - adjust startup flow
+- tighten state handling
