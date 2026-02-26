@@ -32,3 +32,4 @@
 - adjust state handling
 - refine output formatting
 - clean up main loop
+- clean up startup flow
