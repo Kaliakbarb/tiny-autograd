@@ -31,3 +31,4 @@
 - refine help text
 - adjust state handling
 - refine output formatting
+- clean up main loop
