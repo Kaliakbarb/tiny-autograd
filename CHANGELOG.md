@@ -35,3 +35,4 @@
 - clean up startup flow
 - fix input parsing
 - simplify main loop
+- polish config handling
