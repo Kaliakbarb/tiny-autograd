@@ -33,3 +33,4 @@
 - refine output formatting
 - clean up main loop
 - clean up startup flow
+- fix input parsing
