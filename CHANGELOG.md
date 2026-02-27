@@ -38,3 +38,4 @@
 - polish config handling
 - adjust startup flow
 - tighten state handling
+- clean up edge case handling
