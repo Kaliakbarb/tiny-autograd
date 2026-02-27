@@ -30,3 +30,4 @@
 - [ ] add tests
 - [ ] support a config file
 - [ ] keyboard shortcuts
+- [ ] add a CI workflow
