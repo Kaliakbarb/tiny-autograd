@@ -40,3 +40,4 @@
 - tighten state handling
 - clean up edge case handling
 - tighten docs wording
+- refine naming
