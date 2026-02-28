@@ -46,3 +46,4 @@
 - adjust docs wording
 - polish error handling
 - adjust input parsing
+- polish naming
