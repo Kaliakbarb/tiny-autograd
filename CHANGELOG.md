@@ -45,3 +45,4 @@
 - refine docs wording
 - adjust docs wording
 - polish error handling
+- adjust input parsing
