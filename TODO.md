@@ -33,3 +33,4 @@
 - [ ] add a CI workflow
 - [ ] dark mode
 - [ ] refactor into modules
+- [ ] add colors to output
