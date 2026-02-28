@@ -44,3 +44,4 @@
 - simplify startup flow
 - refine docs wording
 - adjust docs wording
+- polish error handling
