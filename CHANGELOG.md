@@ -42,3 +42,4 @@
 - tighten docs wording
 - refine naming
 - simplify startup flow
+- refine docs wording
