@@ -51,3 +51,4 @@
 - simplify validation
 - tighten edge case handling
 - rework error handling
+- adjust output formatting
