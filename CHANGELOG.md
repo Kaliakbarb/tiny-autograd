@@ -49,3 +49,4 @@
 - polish naming
 - tweak edge case handling
 - simplify validation
+- tighten edge case handling
