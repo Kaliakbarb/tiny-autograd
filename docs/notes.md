@@ -19,3 +19,4 @@
 - sketched v2 of the interface on paper
 - wrote down ideas from a blog post I read today
 - edge case: empty input used to crash, fixed
+- thought about a plugin system - overkill for now
