@@ -52,3 +52,4 @@
 - tighten edge case handling
 - rework error handling
 - adjust output formatting
+- fix validation
