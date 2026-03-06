@@ -53,3 +53,4 @@
 - rework error handling
 - adjust output formatting
 - fix validation
+- simplify config handling
