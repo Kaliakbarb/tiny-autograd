@@ -42,3 +42,4 @@
 - [ ] add examples to the readme
 - [ ] add screenshots to the readme
 - [ ] add tests
+- [ ] support a config file
