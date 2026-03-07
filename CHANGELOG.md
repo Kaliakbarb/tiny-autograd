@@ -54,3 +54,4 @@
 - adjust output formatting
 - fix validation
 - simplify config handling
+- improve naming
