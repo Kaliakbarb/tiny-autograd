@@ -55,3 +55,4 @@
 - fix validation
 - simplify config handling
 - improve naming
+- simplify input parsing
